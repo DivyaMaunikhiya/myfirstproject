@@ -1,0 +1,14 @@
+/Users/divya/src/myfirstproject/bin/Debug/net10.0/myfirstproject
+/Users/divya/src/myfirstproject/bin/Debug/net10.0/myfirstproject.deps.json
+/Users/divya/src/myfirstproject/bin/Debug/net10.0/myfirstproject.runtimeconfig.json
+/Users/divya/src/myfirstproject/bin/Debug/net10.0/myfirstproject.dll
+/Users/divya/src/myfirstproject/bin/Debug/net10.0/myfirstproject.pdb
+/Users/divya/src/myfirstproject/obj/Debug/net10.0/myfirstproject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/divya/src/myfirstproject/obj/Debug/net10.0/myfirstproject.AssemblyInfoInputs.cache
+/Users/divya/src/myfirstproject/obj/Debug/net10.0/myfirstproject.AssemblyInfo.cs
+/Users/divya/src/myfirstproject/obj/Debug/net10.0/myfirstproject.csproj.CoreCompileInputs.cache
+/Users/divya/src/myfirstproject/obj/Debug/net10.0/myfirstproject.dll
+/Users/divya/src/myfirstproject/obj/Debug/net10.0/refint/myfirstproject.dll
+/Users/divya/src/myfirstproject/obj/Debug/net10.0/myfirstproject.pdb
+/Users/divya/src/myfirstproject/obj/Debug/net10.0/myfirstproject.genruntimeconfig.cache
+/Users/divya/src/myfirstproject/obj/Debug/net10.0/ref/myfirstproject.dll
